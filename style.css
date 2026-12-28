@@ -119,3 +119,34 @@ button {
         flex-shrink: 0;
     }
 }
+        
+#unitToggle {
+    margin-top: 25px;
+    background: #facc15;
+    color: #1e293b;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#message {
+    color: #fca5a5;
+    margin-top: 10px;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+.forecast-card {
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.forecast-container {
+    align-items: stretch;
+}
+
+button:hover {
+    opacity: 0.85;
+}
